@@ -1,50 +1,24 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# Ilmify
 
-## Get started
+## Project Description:
+This project is a cross-platform scheduling application designed to help students organize their academic schedules around daily Islamic prayer times.
 
-1. Install dependencies
+The application integrates location-based prayer time APIs and scheduling logic to generate recommendations that accommodate daily prayer commitments and personal scheduling constraints.
 
-   ```bash
-   npm install
-   ```
+Key features include:
+* **Prayer-Aware Scheduling:** Incorporates Fajr, Dhuhr, Asr, Maghrib, and Isha into scheduling recommendations.
+* **Dynamic Schedule Optimization:** Adapts scheduling recommendations around prayer times and user-defined constraints.
+* **Location-Based Prayer Times:** Retrieves prayer schedules using external REST APIs.
+* **Maghrib Protection:** Prioritizes preserving time for Maghrib.
+* **Iftar-Aware Scheduling:** Avoids scheduling conflicts with Iftar commitments.
 
-2. Start the app
+## Impact & Usefulness
+This application addresses the challenge of balancing academic responsibilities with daily religious commitments. By incorporating prayer times directly into the scheduling process, Ilmify helps students create more structured and personalized schedules while reducing scheduling conflicts.
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Tech Stack & Libraries
+* **TypeScript**
+* **React Native**
+* **React.js**
+* **JavaScript**
+* **REST APIs**
